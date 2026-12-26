@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this manuscript or verification code, please cite it as below."
+title: "Power-Law Conditional Mutual Information for High-Temperature Quantum Gibbs Marginals (PC-15177)"
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: University of Hong Kong
+date-released: 2026-12-26
+repository-code: "https://github.com/bochencs/pc15177-long-range-gibbs-cmi-power-law"
+license: CC-BY-4.0

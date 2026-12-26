@@ -1,0 +1,7 @@
+$ /usr/bin/python3 check.py
+q 0.17931057818322374 min Z 0.9953239259719712 trace reconstruction error 6.791270216718547e-16
+site 0 lists up to permutation 125 conditional error 1.598721148715621e-14 weighted mass 0.007560003177241972
+site 1 lists up to permutation 125 conditional error 1.6653345361883343e-14 weighted mass 0.012600003352549554
+site 2 lists up to permutation 125 conditional error 1.6875389965559374e-14 weighted mass 0.010800003284809805
+site 3 lists up to permutation 125 conditional error 1.598721155085525e-14 weighted mass 0.005760003109502225
+exact resampling CMI on a proper marginal 2.2499124785468894e-10 <= 1.6754747761019221e-09
